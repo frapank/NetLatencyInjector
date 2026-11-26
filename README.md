@@ -49,3 +49,7 @@ Lagger internally wraps standard `tc` commands like:
 tc qdisc replace dev <iface> root netem delay 100ms
 tc qdisc show dev <iface>
 ```
+
+## License
+
+GNU General Public License v3.0. See [LICENSE](LICENSE).
